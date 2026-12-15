@@ -4,7 +4,7 @@ This Streamlit app is a fictional student learning portfolio and campus-event bu
 
 ## Pages
 - **Home:** introduces a fictional Computer Information Systems student and displays skills from a Python list and profile details from a dictionary.
-- **Coursework:** summarizes learning goals from CIS 211 Labs 4 and 5. The student should verify the descriptions against their own completed work.
+- **Coursework:** **Coursework:** summarizes my completed work from Lab 2 (Bright Bakery Order Calculator) and Lab 4 (Fries Forever Streamlit Project).
 - **Event Planner:** estimates refreshment and room costs using the fixed classroom prices and rules in the assignment.
 
 ## Run the app

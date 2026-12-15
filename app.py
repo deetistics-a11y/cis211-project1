@@ -35,28 +35,42 @@ def home_page():
 
 
 def coursework_page():
-    st.title("Coursework Showcase")
-    st.write("These summaries describe the learning goals of two earlier CIS 211 labs.")
+    st.title("My CIS 211 Coursework")
 
-    st.subheader("Lab 4: Publishing a Streamlit page")
-    st.write(
-        "Lab 4 introduced publishing a Streamlit page and organizing information for people "
-        "visiting the app. The work used Python content along with a list and a dictionary "
-        "to keep related information organized. It also introduced how a Python program can "
-        "be displayed through a simple web interface. This helped me understand how data "
-        "structures can make a page easier to update instead of writing every item separately."
+    st.write("""
+    This page highlights two CIS 211 assignments I completed
+    and explains some of the programming skills I learned.
+    """)
+
+    
+    st.subheader("Lab 2: The Bright Bakery Order Calculator")
+
+    st.write("""
+    In this lab, I created a Python program for a bakery
+    that calculates customer orders for cupcakes, cookies,
+    and muffins. I practiced using input, variables, loops,
+    and conditional statements to check customer orders
+    and calculate prices. I also learned how to apply
+    discounts and delivery fees based on the order total.
+    The assignment helped me understand how Python can
+    be used to solve everyday problems.
+    """)
+
+
+    st.subheader("Lab 4: Fries Forever Streamlit Project")
+
+    st.write("""
+    In this lab, I worked on creating and publishing a Streamlit page
+    for my Fries Forever project. I used Python lists and dictionaries
+    to organize information and display it on the webpage. I learned
+    how Streamlit can turn Python code into an interactive page that
+    people can view. This assignment helped me understand how to
+    organize information and build a basic web application.
+    """)
+
+    st.caption(
+        "These descriptions reflect coursework I completed."
     )
-
-    st.subheader("Lab 5: Widgets, functions, and calculations")
-    st.write(
-        "Lab 5 connected interface controls with Python functions and calculations. It used "
-        "widget values as inputs, then displayed results through the Streamlit layout and data "
-        "display features. Testing helped check whether the program responded correctly to "
-        "different inputs. This helped me see how information entered by a user can move "
-        "through a function and become a result on the screen."
-    )
-    st.caption("These descriptions should be checked against the work you personally completed before submission.")
-
 
 def planner_page():
     st.title("Campus Event Budget Planner")
